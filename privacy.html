@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Athan Privacy Policy</title>
+  <meta name="description" content="How the Athan app handles your data.">
+  <meta name="theme-color" content="#050d1a">
+  <link rel="canonical" href="https://athan.manwar.org/privacy.html">
+  <meta property="og:title" content="Athan Privacy Policy">
+  <meta property="og:description" content="How the Athan app handles your data.">
+  <meta property="og:url" content="https://athan.manwar.org/privacy.html">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"><div class="wrap">
+  <a class="brand" href="index.html">Athan<span lang="ar">أذان</span></a>
+  <nav><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#prayers">Prayers</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main>
+<div class="wrap prose">
+<h1>Athan App Privacy Policy</h1>
+<p class="note">Last Updated: December 2026</p>
+<div class="card">
+    <p>This Privacy Policy explains how the <strong>Athan App</strong> handles your information. The app needs no account, shows no adverts and does no tracking, and the developer does not collect your data. To show prayer times it sends some location information to the services named below.</p>
+  </div>
+<div class="card">
+    <h2>📍 Location Data</h2>
+    <p>Your location is used only to name your city and calculate prayer times. You can detect it with GPS or type a city name.</p>
+    <p>With GPS, your coordinates are sent to OpenStreetMap's Nominatim service to look up the city name; your device's own address lookup service may be used as a fallback. A city name you type is looked up with your device's address lookup service, which may be online. The developer does not receive or keep any of this.</p>
+  </div>
+<div class="card">
+    <h2>🔔 Notifications</h2>
+    <p>Athan alerts are scheduled entirely on your device using local notifications. No push notification service or external server is involved. Notification permissions are only used to deliver prayer time alerts at the correct times.</p>
+  </div>
+<div class="card">
+    <h2>🌐 Network Requests</h2>
+    <p>The app sends your coordinates and chosen calculation settings to <code>api.aladhan.com</code> to fetch prayer times. No account details or usage analytics are included. As with any internet request, the services contacted can see your IP address.</p>
+  </div>
+<div class="card">
+    <h2>💾 Data Storage</h2>
+    <p>Your city name and its coordinates, calculation settings, athan preferences, language choice and any adjusted prayer times are saved on your device. They are not sent to the developer, and are removed if you uninstall the app.</p>
+    <p>If Android backup is turned on for your device, Android may include this data in the backup held in your Google account. You control this in your device settings.</p>
+  </div>
+<div class="card">
+    <h2>🔒 Third-Party SDKs</h2>
+    <p>The app uses <strong>Expo</strong> as its runtime framework. No analytics SDKs, advertising SDKs, or crash-reporting services are included. The Nominatim reverse geocoding service (openstreetmap.org) is an online service used to turn coordinates into a city name.</p>
+  </div>
+<p class="note">Return to <a href="https://manwar.org">manwar.org</a></p>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Mohammad Sajid Anwar · <a href="https://manwar.org">manwar.org</a> · <a href="privacy.html">Privacy policy</a></div></footer>
+<a class="to-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+<script>
+  (function () {
+    var b = document.querySelector('.to-top');
+    function update() { b.classList.toggle('hidden', window.scrollY < 300); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>
+</body>
+</html>
